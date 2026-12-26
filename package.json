@@ -1,7 +1,7 @@
 {
   "name": "@pittica/google-cloud-storage-helpers",
   "private": false,
-  "version": "1.7.3",
+  "version": "1.7.4",
   "description": "Helpers for Google Cloud Storage.",
   "main": "dist/index.js",
   "scripts": {
@@ -26,14 +26,14 @@
   },
   "homepage": "https://github.com/pittica/google-cloud-storage-helpers#README.md",
   "dependencies": {
-    "@google-cloud/storage": "^9.0.0",
-    "@pittica/logger-helpers": "^1.2.2"
+    "@google-cloud/storage": "^9.1.0",
+    "@pittica/logger-helpers": "^1.2.3"
   },
   "devDependencies": {
-    "@babel/cli": "^8.1.0",
+    "@babel/cli": "^8.1.8",
     "mkdirp": "^3.0.1",
-    "prettier": "^3.10.0",
-    "rimraf": "^6.1.4",
+    "prettier": "^3.10.3",
+    "rimraf": "^6.1.6",
     "run-func": "^3.0.0"
   }
 }
